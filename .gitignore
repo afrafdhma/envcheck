@@ -1,0 +1,9 @@
+*.exe
+*.test
+envcheck
+.env
+.DS_Store
+.done
+.published
+target/
+__pycache__/
